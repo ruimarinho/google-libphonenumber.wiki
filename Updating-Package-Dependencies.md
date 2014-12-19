@@ -1,5 +1,3 @@
-## Updating package dependencies
-
 ### Updating libphonenumber
 
 Fetch the wanted revision from the [googlei18n/libphonenumber](https://github.com/googlei18n/libphonenumber) repository:
