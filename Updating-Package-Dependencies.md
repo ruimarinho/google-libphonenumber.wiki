@@ -3,7 +3,7 @@
 Fetch the wanted revision from the [googlei18n/libphonenumber](https://github.com/googlei18n/libphonenumber) repository:
 
 ```sh
-curl -L https://github.com/googlei18n/libphonenumber/archive/<commit-sha1,branch,tag>.tar.gz | tar -xvf - --strip-components=4 -C lib/closure/goog/i18n/phonenumbers --include=*javascript/i18n/phonenumbers*
+curl -L https://github.com/googlei18n/libphonenumber/archive/libphonenumber-<tag>.tar.gz | tar -xvf - --strip-components=4 -C lib/closure/goog/i18n/phonenumbers --include=*javascript/i18n/phonenumbers*
 ```
 
 (Optional) Update the library dependencies (unlikely to change in the foreseeable future):
