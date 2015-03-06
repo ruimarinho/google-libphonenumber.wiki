@@ -10,7 +10,7 @@ curl -L https://github.com/googlei18n/libphonenumber/archive/libphonenumber-<tag
 
 ```sh
 chmod +x node_modules/seegno-closure-library/closure/bin/build/depswriter.py
-node_modules/seegno-closure-library/closure/bin/build/depswriter.py --root_with_prefix="./lib/closure/goog ../../../../lib/closure/goog" | sed -E '/metadatalite|metadatafortesting/d' > ./lib/closure/goog/deps.js
+rm ./lib/closure/goog/deps.js && node_modules/seegno-closure-library/closure/bin/build/depswriter.py --root_with_prefix="./lib/closure/goog ../../../../lib/closure/goog" | sed -E '/metadatalite|metadatafortesting/d' > ./lib/closure/goog/deps.js
 ```
 
 ### Updating closure-library
