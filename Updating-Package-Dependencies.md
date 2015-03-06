@@ -12,7 +12,11 @@ If the `googlei18n/libphonenumber` update modifies the required dependencies, so
 
 ```sh
 chmod +x node_modules/seegno-closure-library/closure/bin/build/depswriter.py
-rm ./lib/closure/goog/deps.js && node_modules/seegno-closure-library/closure/bin/build/depswriter.py --root_with_prefix="./lib/closure/goog '<basePath>/lib/closure/goog'" | sed -E '/metadatalite|metadatafortesting/d' | sed -E $'s/\'<basePath>/basePath + \'/' > ./lib/closure/goog/deps.js```
+```
+
+```sh
+rm ./lib/closure/goog/deps.js && node_modules/seegno-closure-library/closure/bin/build/depswriter.py --root_with_prefix="./lib/closure/goog '<basePath>/lib/closure/goog'" | sed -E '/metadatalite|metadatafortesting/d' | sed -E $'s/\'<basePath>/basePath + \'/' > ./lib/closure/goog/deps.js
+```
 
 ### Updating seegno-closure-library
 
