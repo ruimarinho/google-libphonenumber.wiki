@@ -17,7 +17,7 @@ rm ./lib/closure/goog/deps.js && node_modules/seegno-closure-library/closure/bin
 
 ### Updating seegno-closure-library
 
-This project uses a mirror of the upstream Google Closure Library but repackaged for npm and without global namespace pollution. The package is maintained by [Seegno](https://github.com/seegno/closure-library) and receives regular updates.
+This project uses a mirror of the upstream Google Closure Library but repackaged for npm and without global namespace pollution. The [package](https://github.com/seegno/closure-library) is maintained by Seegno and receives regular updates.
 
 If you absolutely need to update to the latest Google Closure Library version you may have to fork the `seegno-closure-library` and follow the project's instructions on how to merge with the upstream repository. This is unlikely to happen because `libphonenumber` uses a very small and pretty stable set of closure dependences.
 
